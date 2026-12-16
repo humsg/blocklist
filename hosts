@@ -1,61 +1,81 @@
-! Other
+# Other
 #best.ovslegodl.sched.ovscdns.com
-||poweredby.jads.co^
-||events.appsflyer.com^
-||t.appsflyer.com^
-||check.rayjump.com^
-||lazy.rayjump.com^
-||o1069899.ingest.sentry.io^
-||api2.branch.io^
+poweredby.jads.co
+events.appsflyer.com
+t.appsflyer.com
+check.rayjump.com
+lazy.rayjump.com
+o1069899.ingest.sentry.io
+api2.branch.io
 
-! 163
-||appconf.mail.163.com^
-||analytics.163.com^
-||dr.netease.im^
-||lbs.netease.im^
-||link.netease.im^
+# 163
+appconf.mail.163.com
+analytics.163.com
+dr.netease.im
+lbs.netease.im
+link.netease.im
 
-! Adobe
-||192.150.14.69^
-||192.150.18.101^
-||192.150.18.108^
-||192.150.22.40^
-||192.150.8.100^
-||192.150.8.118^
-||3dns*.adobe.com^
-||acdid.acdsystems.com^
-||acroipm*.adobe.com^
-||activate*.adobe.com^
-||adminconsole.adobe.com^
-||adobe-dns*.adobe.com^
-||adobe.activate.com^
-||adobeereg.com^
-||adobeid-na1.services.adobe.com^
-||adobelogin.com^
-||api.account.adobe.com^
-||armmf.adobe.com^
-||assets*.adobe.com^
-||cc*.adobe.io^
-||creative.adobe.com^
-||crl.verisign.net^
-||crs.cr.adobe.com^
-||ereg.adobe.com^
-||hl*rcv*.adobe.com^
-||ic.adobe.io^
-||lcs-*.adobe.io^
-||licenses.adobe.com^
-||licensing.adobe.co^
-||myportfolio.com^
-||na1r.services.adobe.com^
-||ood.opsource.net^
-||practivate.adobe*^
-||prod.acp.adobeoobe.com^
-||spark.adobe.com^
-||tss-geotrust-crl.thawte.com^
-||wip*.adobe.com^
-||wwis-dubc1-vip60.adobe.com^
+# Adobe
+#armmf.adobe.com
+3dns.adobe.com
+3dns-1.adobe.com
+3dns-2.adobe.com
+3dns-3.adobe.com
+3dns-4.adobe.com
+acroipm.adobe.com
+acroipm2.adobe.com
+activate.adobe.com
+activate-sea.adobe.com
+activate-sjc0.adobe.com
+adminconsole.adobe.com
+adobe-dns.adobe.com
+adobe-dns-1.adobe.com
+adobe-dns-2.adobe.com
+adobe-dns-3.adobe.com
+adobe-dns-4.adobe.com
+adobe.activate.com
+adobeereg.com
+adobeid-na1.services.adobe.com
+adobelogin.com
+api.account.adobe.com
+assets.adobe.com
+assets2.adobe.com
+cc-api-data.adobe.io
+cchome.adobe.io
+cctypekit.adobe.io
+creative.adobe.com
+crl.verisign.net
+crs.cr.adobe.com
+ereg.adobe.com
+hl2rcv.adobe.com
+hlrcv.stage.adobe.com
+ic.adobe.io
+lcs-cops.adobe.io
+lcs-entitlement.adobe.io
+lcs-robs.adobe.io
+lcs-ulecs.adobe.io
+licenses.adobe.com
+licensing.adobe.co
+lmlicenses.wip6.adobe.com
+myportfolio.com
+na1r.services.adobe.com
+ood.opsource.net
+practivate.adobe
+practivate.adobe.com
+practivate.adobe.ipp
+practivate.adobe.newoa
+practivate.adobe.ntp
+prod.acp.adobeoobe.com
+spark.adobe.com
+tss-geotrust-crl.thawte.com
+wip.adobe.com
+wip1.adobe.com
+wip2.adobe.com
+wip3.adobe.com
+wip4.adobe.com
+wwis-dubc1-vip60.adobe.com
 
-! Alibaba
+# Alibaba
 #ynuf.aliapp.org
 #cf.aliyun.com
 #diablo.alibaba.com
@@ -66,49 +86,54 @@
 #vo.aicdn.com
 #gw.alicdn.com
 #heic.alicdn.com
-||adash*.ut.taobao.com^
-||cbu01.alicdn.com^
-||umdc.aliapp.org^
-||userlink.alicdn.com^
+adashbc.ut.taobao.com
+adashxgc.ut.taobao.com
+adashx4ae.ut.taobao.com
+cbu01.alicdn.com
+umdc.aliapp.org
+userlink.alicdn.com
 
-! Amazon
+# Amazon
 #a.media-amazon.com
 #images-na.ssl-images-amazon.com
 #m.media-amazon.com
-||aviary.amazon.com^
-||amazon-adsystem.com^
-||arcus-uswest.amazon.com^
-||associates-amazon.com^
-||unagi*.amazon.com^
-||msh.amazon.com^
-||transient.amazon.com^
+aviary.amazon.com
+amazon-adsystem.com
+arcus-uswest.amazon.com
+associates-amazon.com
+unagi.amazon.com
+unagi-na.amazon.com
+msh.amazon.com
+transient.amazon.com
 
-! Apple
+# Apple
 #weather-data.apple.com
 #a2047.dscb.akamai.net
 #keyvalueservice.icloud.com
 #keyvalueservice.fe.apple-dns.net
-||gdmf.apple.com^
-||appldnld.apple.com^
-||mesu.apple.com^
-||gg.apple.com^
-||ns.itunes.apple.com^
-||ocsp-a.g.aaplimg.com^
-||ocsp.apple.com^
-||ocsp.int-x3.letsencrypt.org^
-||updates*.cdn-apple.com^
-||world-gen.g.aaplimg.com^
-||xp.apple.com^
-||api*.smoot.apple.com^
-||fbs.smoot.apple.com^
-||bookkeeper.itunes.apple.com^
-||iphonesubmissions.apple.com^
+gdmf.apple.com
+appldnld.apple.com
+mesu.apple.com
+gg.apple.com
+ns.itunes.apple.com
+ocsp-a.g.aaplimg.com
+ocsp.apple.com
+ocsp.int-x3.letsencrypt.org
+updates.cdn-apple.com
+updates-http.cdn-apple.com
+world-gen.g.aaplimg.com
+xp.apple.com
+api.smoot.apple.com
+api-glb-ash.smoot.apple.com
+fbs.smoot.apple.com
+bookkeeper.itunes.apple.com
+iphonesubmissions.apple.com
 
-! Baidu
-||hm.baidu.com^
-||mobads.baidu.com^
+# Baidu
+hm.baidu.com
+mobads.baidu.com
 
-! Bilibili
+# Bilibili
 #upos-sz-mirrorcosov.bilivideo.com
 #i0.hdslb.com
 #i1.hdslb.com
@@ -123,30 +148,30 @@
 #grpc.biliapi.net
 #api.vc.bilibili.com
 #member.bilibili.com
-||cm.bilibili.com^
-||data.bilibili.com^
-||dataflow.biliapi.com^
-||elec.bilibili.com^
-||k1-biligame.gslb.ksyuncdn.com^
-||live-trace.bilibili.com^
-||mall.bilibili.com^
-||miniapp.bilibili.com^
-||line3-h5-mobile-api.biligame.com^
-||pay.bilibili.com^
-||impression.biligame.com^
+cm.bilibili.com
+data.bilibili.com
+dataflow.biliapi.com
+elec.bilibili.com
+k1-biligame.gslb.ksyuncdn.com
+live-trace.bilibili.com
+mall.bilibili.com
+miniapp.bilibili.com
+line3-h5-mobile-api.biligame.com
+pay.bilibili.com
+impression.biligame.com
 
 # COX
 #coxappapi.cox.com
 #saqzrun.x.incapdns.net
 
-! DaysMatter
-||app-cdn.2q10.com^
-||app-cdn.2q10.com.wswebpic.com^
-||daysmatter.com^
-||icity-sh.2q10.com^
-||pic.yupoo.com^
+# DaysMatter
+app-cdn.2q10.com
+app-cdn.2q10.com.wswebpic.com
+daysmatter.com
+icity-sh.2q10.com
+pic.yupoo.com
 
-! Douban
+# Douban
 #img1.doubanio.com
 #img2.doubanio.com
 #img3.doubanio.com
@@ -162,58 +187,58 @@
 #qnmob3.doubanio.com.w.alikunlun.com
 #qnmob3.doubanio.com
 #api.douban.com
-||erebor.douban.com^
-||push.douban.com^
-||bjimp.voiceads.cn^
-||iflyad.bj.openstorage.cn^
-||janapi.jd.com.gslb.qianxun.com^
-||be0b0qfx.ovslegovideo.sched.apdcdn.com^
-||t-dsp.pinduoduo.com^
-||video-dsp.pddpic.com^
+erebor.douban.com
+push.douban.com
+bjimp.voiceads.cn
+iflyad.bj.openstorage.cn
+janapi.jd.com.gslb.qianxun.com
+be0b0qfx.ovslegovideo.sched.apdcdn.com
+t-dsp.pinduoduo.com
+video-dsp.pddpic.com
 
-! Facebook
+# Facebook
 #graph.facebook.com
 #web.facebook.com
 #www.facebook.com
-||ads.ak.facebook.com^
-||creative.ak.fbcdn.net^
-||connect.facebook.net^
+ads.ak.facebook.com
+creative.ak.fbcdn.net
+connect.facebook.net
 
-! Flyertrip
+# Flyertrip
 #flyerteaphoto.b0.aicdn.com
 #ptf.flyertrip.com
-||3n73bsog.tweb.sched.ovscdns.com^
-||ap2.qiyukf.com^
-||api.map.baidu.com^
-||api.map.n.shifen.com^
-||atf.flyertrip.com^
-||disp-mazumv6tmp.ias.tencent-cloud.net^
-||kepler.jd.com.gslb.qianxun.com^
-||license.vod2.myqcloud.com^
-||mapi.m.jd.com.gslb.qianxun.com^
-||mlvbdc.live.qcloud.com^
-||outsea.yun-app.net^
-||qzs.gdtimg.com^
-||stat2.openinstall.io^
-||userlink.alicdn.com.danuoyi.tbcache.com^
-||wanproxy-hz.127.net^
+3n73bsog.tweb.sched.ovscdns.com
+ap2.qiyukf.com
+api.map.baidu.com
+api.map.n.shifen.com
+atf.flyertrip.com
+disp-mazumv6tmp.ias.tencent-cloud.net
+kepler.jd.com.gslb.qianxun.com
+license.vod2.myqcloud.com
+mapi.m.jd.com.gslb.qianxun.com
+mlvbdc.live.qcloud.com
+outsea.yun-app.net
+qzs.gdtimg.com
+stat2.openinstall.io
+userlink.alicdn.com.danuoyi.tbcache.com
+wanproxy-hz.127.net
 
-! Google
+# Google
 #eligibility-panelresearch.googlevideo.com
 #redirector.googlevideo.com
 #i.ytimg.com
 #yt3.ggpht.com
 #www.googletagmanager.com
-||update.googleapis.com^
-||adservice.google.com^
-||googleads.g.doubleclick.net^
-||play.google.com^
-||google-analytics.com^
-||www.googleadservices.com^
-||safebrowsing.googleapis.com^
-||app-measurement.com^
+update.googleapis.com
+adservice.google.com
+googleads.g.doubleclick.net
+play.google.com
+google-analytics.com
+www.googleadservices.com
+safebrowsing.googleapis.com
+app-measurement.com
 
-! ifeng.com
+# ifeng.com
 #big1.ifengcdn.com
 #d.ifengimg.com
 #i.ifeng.com
@@ -222,81 +247,89 @@
 #x0.ifengimg.com
 #x2.ifengimg.com
 #ugc-img.ifengimg.com
-||aa1.ifeng.com^
-||ae4.ifeng.com^
-||ao.r7f.ifeng.com^
-||api.3g.ifeng.com^
-||api.iapps.ifeng.com^
-||api.iclient.ifeng.com^
-||api.newad.ifeng.com^
-||as.g*.ifeng.com^
-||avideo.ifengcdn.com^
-||ax.ifeng.com^
-||bb2.ifeng.com^
-||bdfpbimg.ifengimg.com^
-||bvakl.ifeng.com^
-||c*.ifengimg.com^
-||cc3.ifeng.com^
-||cdgfa.ifeng.com^
-||comment.ifeng.com^
-||console.zhibo.ifeng.com^
-||cs3.ifengcdn.com^
-||cx.ifengbi.com^
-||deliver.ifeng.com^
-||dkg.ifeng.com^
-||err.ifengcloud.ifeng.com^
-||exp.3g.ifeng.com^
-||fengcx.com^
-||g8f.ifeng.com^
-||game.ifeng.com^
-||iaclick.ifeng.com^
-||ichat.3g.ifeng.com^
-||ifengad.3g.ifeng.com^
-||ips.ifeng.com^
-||jiejg.ifeng.com^
-||nine.ifeng.com^
-||p*.ifengimg.com^
-||playtv-live.ifeng.com^
-||qcvf.ifeng.com^
-||qrcode.ifeng.com^
-||region.ifeng.com^
-||rugncn.ifeng.com^
-||shankapi.ifeng.com^
-||snbnhngl.ifeng.com^
-||stadig*.ifeng.com^
-||y*.ifengimg.com^
-||ztyumn.ifeng.com^
+aa1.ifeng.com
+ae4.ifeng.com
+ao.r7f.ifeng.com
+api.3g.ifeng.com
+api.iapps.ifeng.com
+api.iclient.ifeng.com
+api.newad.ifeng.com
+as.g4.ifeng.com
+as.g5s.ifeng.com
+avideo.ifengcdn.com
+ax.ifeng.com
+bb2.ifeng.com
+bdfpbimg.ifengimg.com
+bvakl.ifeng.com
+c0.ifengimg.com
+c1.ifengimg.com
+cc3.ifeng.com
+cdgfa.ifeng.com
+comment.ifeng.com
+console.zhibo.ifeng.com
+cs3.ifengcdn.com
+cx.ifengbi.com
+deliver.ifeng.com
+dkg.ifeng.com
+err.ifengcloud.ifeng.com
+exp.3g.ifeng.com
+fengcx.com
+g8f.ifeng.com
+game.ifeng.com
+iaclick.ifeng.com
+ichat.3g.ifeng.com
+ifengad.3g.ifeng.com
+ips.ifeng.com
+jiejg.ifeng.com
+nine.ifeng.com
+p0.ifengimg.com
+p1.ifengimg.com
+p2.ifengimg.com
+p3.ifengimg.com
+playtv-live.ifeng.com
+qcvf.ifeng.com
+qrcode.ifeng.com
+region.ifeng.com
+rugncn.ifeng.com
+shankapi.ifeng.com
+snbnhngl.ifeng.com
+stadig.ifeng.com
+stadig0.ifeng.com
+y0.ifengimg.com
+y1.ifengimg.com
+y3.ifengimg.com
+ztyumn.ifeng.com
 
-! iqiyi
-||afdback.ppsimg.com^
-||cr-status.iqiyi.com^
-||cupid.iqiyi.com^
-||ef-dongfeng.tanx.com^
-||f74f7f7765f8a2f6.ngaa.net.cn^
-||iqiyi-mipdx.cn.miaozhen.com^
-||iqiyim.adtrack.enlightent.cn^
-||mbdlog.iqiyi.com^
-||myg.qy.net^
-||paopao-monitor.iqiyi.com^
-||puma-api.iqiyi.com^
-||show.ssports.com^
-||www.qchannel01.cn^
+# iqiyi
+afdback.ppsimg.com
+cr-status.iqiyi.com
+cupid.iqiyi.com
+ef-dongfeng.tanx.com
+f74f7f7765f8a2f6.ngaa.net.cn
+iqiyi-mipdx.cn.miaozhen.com
+iqiyim.adtrack.enlightent.cn
+mbdlog.iqiyi.com
+myg.qy.net
+paopao-monitor.iqiyi.com
+puma-api.iqiyi.com
+show.ssports.com
+www.qchannel01.cn
 
-! JD
-||kepler.jd.com^
-||knicks.jd.com^
-||mapi.m.jd.com^
-||xlog.jd.com^
+# JD
+kepler.jd.com
+knicks.jd.com
+mapi.m.jd.com
+xlog.jd.com
 
-! Microsoft
+# Microsoft
 #mobile.pipe.aria.microsoft.com
 #cs9.wac.phicdn.net
-||activity.windows.com^
-||settings-win.data.microsoft.com^
-||mobile.events.data.microsoft.com^
-||in.appcenter.ms^
+activity.windows.com
+settings-win.data.microsoft.com
+mobile.events.data.microsoft.com
+in.appcenter.ms
 
-! Nintendo
+# Nintendo
 #c.shop.nintendowifi.net
 #cbvc.cdn.nintendo.net
 #cbvc.nintendo.net
@@ -327,10 +360,11 @@
 #versionlist for 3DS, switch?
 #tagaya-ctr.cdn.nintendo.net
 
-! OpenAI
-||bzr*.openai.com^
+# OpenAI
+bzr.openai.com
+bzrcdn.openai.com
 
-! Papergames
+# Papergames
 #api-deepspace.papegames.com
 #comet.papegames.com
 #passport.papegames.com
@@ -338,38 +372,40 @@
 #x3cn-loginsvr.papegames.com
 #x3cn-client-v5f07v7sh48a00mhuu.papegames.com
 #papegames.qiyukf.com
-||auth.wosms.cn^
-||analytics.oceanengine.com^
-||beacon-api.aliyuncs.com^
-||fp-it.fengkongcloud.com^
-||network-monitor-sdk-x3cn-prod.cn-shanghai*.log.aliyuncs.com^
-||enrichgw.10010.com^
-||dig.bdurl.net^
-||api-access.pangolin-sdk-toutiao*.com^
-||tnc3-alisc1.zijieapi.com^
-||toblog.ctobsnssdk.com^
-||sf3-fe-tos.pglstatp-toutiao.com^
-||vmesh.miguvideo.com^
-||v.miguvideo.com^
-||uem.migu.cn^
-||ios.bugly.qq.com^
-||ios.crashsight.qq.com^
-||ca.iadsdk.apple.com^
+auth.wosms.cn
+analytics.oceanengine.com
+beacon-api.aliyuncs.com
+fp-it.fengkongcloud.com
+network-monitor-sdk-x3cn-prod.cn-shanghai.log.aliyuncs.com
+network-monitor-sdk-x3cn-prod.cn-shanghai-b.log.aliyuncs.com
+enrichgw.10010.com
+dig.bdurl.net
+api-access.pangolin-sdk-toutiao.com
+api-access.pangolin-sdk-toutiao1.com
+tnc3-alisc1.zijieapi.com
+toblog.ctobsnssdk.com
+sf3-fe-tos.pglstatp-toutiao.com
+vmesh.miguvideo.com
+v.miguvideo.com
+uem.migu.cn
+ios.bugly.qq.com
+ios.crashsight.qq.com
+ca.iadsdk.apple.com
 
-! portainer.io
-||portainer-io-assets.sfo2.digitaloceanspaces.com^
+# portainer.io
+portainer-io-assets.sfo2.digitaloceanspaces.com
 
-! Reddit
-||w3-reporting.reddit.com^
-||e.reddit.com^
+# Reddit
+w3-reporting.reddit.com
+e.reddit.com
 
-! Sina
+# Sina
 #api.weibo.com
 
-! Synology
-||srmdb.synology.com^
+# Synology
+srmdb.synology.com
 
-! Tencent
+# Tencent
 #dldir1.qq.com
 #minorshort.weixin.qq.com
 #extshort.weixin.qq.com
@@ -377,7 +413,6 @@
 #szlong.weixin.qq.com
 #hkaxshort.weixin.qq.com
 #hkdisas.weixin.qq.com
-#hkextshort.weixin.qq.com
 #hkextshort.weixin.qq.com
 #hklong.weixin.qq.com
 #hkminorshort.weixin.qq.com
@@ -418,66 +453,62 @@
 #p.qpic.cn
 #qqtuan.qq.com
 #1656649268.1327041961554299424.sngdia.imtmp.net
-#cdnimg.3g.qq.com
 #keyrotate.qq.com
 #casestudy.html5.qq.com
 #imgcache.qq.com
-#long.weixin.qq.com
 #long.open.weixin.qq.com
 #open.weixin.qq.com
 #short.weixin.qq.com
 #privacy.qq.com
 #ads.privacy.qq.com
-||dns.weixin.qq.com^
-||res*.servicewechat.com^
-||aewebproxy.weixin.qq.com^
-||badjs.weixinbridge.com^
-||gdt.qq.com^
-||mazu.m.qq.com^
-||mttstr.beacon.qq.com^
-||pingma.qq.com^
-||qbwup.imtt.qq.com^
-||sdk.e.qq.com^
-||szmg.qq.com^
-||wup.html5.qq.com^
-||wup.imtt.qq.com^
-||wxa.weixin.qq.com^
-||wxa.wxs.qq.com^
-||wxapp.tc.qq.com^
-||dl1023.tcdn.qq.com^
-||servicewechat.legodlied1-dk.sched.dcloudstc.com^
-||static-res.qq.com^
-||tetrack.qq.com^
-||tpns.tencent.com^
-||api.poll.video.qq.com^
-||h.trace.qq.com^
-||doh.pub^
-||httpdns.tencentcloudapi.com^
-||httpdns.cloud.tencent.com^
-||1.12.12.12^
-||120.53.53.53^
-||119.29.29.29^
-||119.28.28.28^
+dns.weixin.qq.com
+res.servicewechat.com
+resstatic.servicewechat.com
+aewebproxy.weixin.qq.com
+badjs.weixinbridge.com
+gdt.qq.com
+mazu.m.qq.com
+mttstr.beacon.qq.com
+pingma.qq.com
+qbwup.imtt.qq.com
+sdk.e.qq.com
+szmg.qq.com
+wup.html5.qq.com
+wup.imtt.qq.com
+wxa.weixin.qq.com
+wxa.wxs.qq.com
+wxapp.tc.qq.com
+dl1023.tcdn.qq.com
+servicewechat.legodlied1-dk.sched.dcloudstc.com
+static-res.qq.com
+tetrack.qq.com
+tpns.tencent.com
+api.poll.video.qq.com
+h.trace.qq.com
+httpdns.tencentcloudapi.com
+httpdns.cloud.tencent.com
 
-! Umeng
-||*logs.umengcloud.com^
-||*logs.umeng.com^
-||errlog.umeng.com^
-||sec.umeng.com^
-||uop.umeng.com^
-||log.umsns.com^
-||v1.cnzz.com^
+# Umeng
+alogs.umengcloud.com
+ulogs.umengcloud.com
+alogs.umeng.com
+ulogs.umeng.com
+errlog.umeng.com
+sec.umeng.com
+uop.umeng.com
+log.umsns.com
+v1.cnzz.com
 
-! Ubiquiti
+# Ubiquiti
 #fprint-api.unifi-ai.com
 #fprint-ml-poc.dev.svc.ui.com
-||o21767.ingest.us.sentry.io^
-||trace.svc.ui.com^
-||trace.dev.svc.ui.com^
-||trunking.svc.ui.com^
-||crash-report-service.svc.ui.com^
+o21767.ingest.us.sentry.io
+trace.svc.ui.com
+trace.dev.svc.ui.com
+trunking.svc.ui.com
+crash-report-service.svc.ui.com
 
-! Ximalaya
+# Ximalaya
 #imagev2.xmcdn.com
 #imagev2.xmcdn.com.w.cdngslb.com
 #download.ali.xmcdn.com
@@ -493,184 +524,87 @@
 #searchera.ximalaya.com
 #searchwsa.ximalaya.com
 #s1.xmcdn.com
-||5x1g4qzg.e0.sched.ovscdns.com^
-||a8er47ax.e0.sched.ovscdns.com^
-||fdtuflwl.e0.sched.ovscdns.com^
-||h9imt8jv.e0.sched.ovscdns.com^
-||goju72w9.e0.sched.ovscdns.com^
-||mts9tqva.e0.sched.ovscdns.com^
-||3n9ngsc8.e0.sched.ovscdns.com^
-||adbehavior.ximalaya.com^
-||adbs.ximalaya.com^
-||adse*.ximalaya.com^
-||api2.ctc.ximalaya.com^
-||ar.ximalaya.com^
-||audio.ali.xmcdn.com^
-||dns.ximalaya.com^
-||fdfs.xmcdn.com^
-||fdfs.xmcdn.com.w.cdngslb.com^
-||gslb*.ximalaya.com^
-||linkeye.ximalaya.com^
-||live*.ximalaya.com^
-||location*.ximalaya.com^
-||mermaid.ximalaya.com^
-||mobile.tx.ximalaya.com^
-||mp*.ximalaya.com^
-||mwsa.ximalaya.com^
-||otbs.ctc.ximalaya.com^
-||passportws.ximalaya.com^
-||wwwbs.ximalaya.com^
-||xdcs-collector.ximalaya.com^
-||mhera.ximalaya.com^
-||ppstatic.test.ximalaya.com^
+5x1g4qzg.e0.sched.ovscdns.com
+a8er47ax.e0.sched.ovscdns.com
+fdtuflwl.e0.sched.ovscdns.com
+h9imt8jv.e0.sched.ovscdns.com
+goju72w9.e0.sched.ovscdns.com
+mts9tqva.e0.sched.ovscdns.com
+3n9ngsc8.e0.sched.ovscdns.com
+adbehavior.ximalaya.com
+adbs.ximalaya.com
+adse.wsa.ximalaya.com
+adsehera.ximalaya.com
+api2.ctc.ximalaya.com
+ar.ximalaya.com
+audio.ali.xmcdn.com
+dns.ximalaya.com
+fdfs.xmcdn.com
+fdfs.xmcdn.com.w.cdngslb.com
+gslbali.ximalaya.com
+gslbtx.ximalaya.com
+linkeye.ximalaya.com
+live.ximalaya.com
+liveroom.ximalaya.com
+livewsa.ximalaya.com
+location.ximalaya.com
+locationhera.ximalaya.com
+mermaid.ximalaya.com
+mobile.tx.ximalaya.com
+mp.ximalaya.com
+mphera.ximalaya.com
+mwsa.ximalaya.com
+otbs.ctc.ximalaya.com
+passportws.ximalaya.com
+wwwbs.ximalaya.com
+xdcs-collector.ximalaya.com
+mhera.ximalaya.com
+ppstatic.test.ximalaya.com
 
-! public-doh-servers
-||*doh.mullvad.net^
-||*dnswarden.com^
-||adblock.mydns.network^
-||adfree.usableprivacy.net^
-||*securedns.eu^
-||*cleanbrowsing.org^
-||*dnslify.com^
-||*censurfridns.dk^
-||*uncensoreddns.org^
-||*dnscepat.id^
-||bravedns.com^
-||canadianshield.cira.ca^
-||cloudflare-dns.com^
-||cloudflare-gateway.com^
-||commons.host^
-||dns*.quad9.net^
-||dns*.digitale-gesellschaft.ch^
-||dns*.dnscrypt.ca^
-||*nextdns.io^
-||dns*.alekberg.net^
-||dns*.developer.li^
-||dns.google^
-||dns.aa.net.uk^
-||dns*.adguard.com^
-||dns.alidns.com^
-||dns.arapurayil.com^
-||dns*.wugui.zone^
-||dns.bitgeek.in^
-||dns.brahma.world^
-||dns.cfiec.net^
-||dns.cloudflare.com^
-||dns.cmrg.net^
-||dns*.comss.one^
-||dns.containerpi.com^
-||dns.decloudus.com^
-||dns.dnshome.de^
-||dns.dns-over-https.com^
-||dns.dnsoverhttps.net^
-||dns-*.dnsforfamily.com^
-||dns.flatuslifir.is^
-||dnsforge.de^
-||dns.google.com^
-||dns.hostux.net^
-||dns.larsdebruin.net^
-||dns.mrkaran.dev^
-||dns.neutopia.org^
-||*nixnet.xyz^
-||dns.oszx.co^
-||dnsotls.lab.nic.cl^
-||dnsovertls*.sinodun.com^
-||dns.pub^
-||dns.pumplex.com^
-||*dns.rubyfish.cn^
-||dns.switch.ch^
-||dns.t53.de^
-||dns-tls.bitwiseshift.net^
-||dns.twnic.tw^
-||doh*.b-cdn.net^
-||doh*.blahdns.com^
-||doh*.abmb.win^
-||*seby.io^
-||do*.360.cn^
-||doh.42l.fr^
-||doh.applied-privacy.net^
-||doh.appliedprivacy.net^
-||doh.armadillodns.net^
-||doh.*.ahadns.net^
-||doh.blockerdns.com^
-||doh.captnemo.in^
-||*pi-dns.com^
-||doh.crypto.sx^
-||doh.defaultroutes.de^
-||doh.dns.apple.com^
-||*dns.sb^
-||dohdot.coxlab.net^
-||*opendns.com^
-||do*.ffmuc.net^
-||doh*.xfinity.com^
-||doh.li^
-||doh.libredns.gr^
-||doh.libredns.org^
-||dot.libredns.gr.com^
-||doh.netweaver.uk^
-||doh.powerdns.org^
-||*tiarap.org^
-||*tiar.app^
-||dohtrial.att.net^
-||dot.pub^
-||*dns.lavate.ch^
-||fdns*.dismail.de^
-||fi.do*.dns.snopyta.org^
-||freedns.controld.com^
-||getdnsapi.net^
-||google-public-dns-*.google.com^
-||ibksturm.synology.me^
-||ibuki.cgnat.net^
-||jarjar.meganerd.nl^
-||jcdns.fun^
-||jit.ddns.net^
-||kaitain.restena.lu^
-||ns*.dnsprivacy.at^
-||ns*.recursive.dnsbycomodo.com^
-||odvr.nic.cz^
-||one.one.one.one^
-||ordns.he.net^
-||*dns.faelix.net^
-||privacydns.go6lab.si^
-||public.dns.iij.jp^
-||resolver-eu.lelux.fi^
-||rpz-public-resolver1.rrdns.pch.net^
-||rumpelsepp.org^
-||tls-dns-u.odvr.dns-oarc.net^
-||dns.jd.com^
-||dns.weibo.cn^
-||dns.weixin.qq.com.cn^
-||*httpdns*.aliyuncs.com^
-||httpdns.alicdn.com^
-||http*dns.baidu.com^
-||httpdns.baidubce.com^
-||httpdns.bilivideo.com^
-||httpdns.c.cdnhwc2.com^
-||httpdns1.cc.cdnhwc5.com^
-||httpdns*.meituan.com^
-||httpdns.music.163.com^
-||httpdns.c.163.com^
-||httpdns*.n.netease.com^
-||httpdns.*.oppomobile.com^
-||httpdns.volcengineapi.com^
-||httpdns.yunxindns.com^
-||*dns.kwd.inkuai.com^
-||dns.iqiyi.com^
-||dns.qiyipic.iqiyi.com^
-||doh.iqiyi.com^
-||doh.ptqy.gitv.tv^
-||dotserver.douyucdn.cn^
-||hdns.ksyun.com^
-||httpdns*.platform.dbankcloud.cn^
-||httpdns.platform.dbankcloud.com^
-||httpdns.bcelive.com^
-||httpdns.browser.miui.com^
-||httpdns.cctv.com^
-||httpdns.danuoyi.tbcache.com^
-||httpdns.gslb.yy.com^
-||httpdns.huaweicloud.com^
-||httpdns.kg.qq.com^
-||httpdns.n.shifen.com^
-||httpdns.*.heytapmobi.com^
-||httpdns.pro^
-||httpdns.zybang.com^
+# CHN HTTPDNS
+dns.jd.com
+dns.weibo.cn
+dns.weixin.qq.com.cn
+httpdns-api.aliyuncs.com
+httpdns-sc.aliyuncs.com
+resolvers-cn.httpdns.aliyuncs.com
+httpdns.alicdn.com
+httpdns.baidu.com
+httpsdns.baidu.com
+httpdns.baidubce.com
+httpdns.bilivideo.com
+httpdns.c.cdnhwc2.com
+httpdns1.cc.cdnhwc5.com
+httpdns.meituan.com
+httpdnsvip.meituan.com
+httpdns.music.163.com
+httpdns.c.163.com
+httpdns.n.netease.com
+httpdns-sdk.n.netease.com
+httpdns.push.oppomobile.com
+httpdns.ocloud.oppomobile.com
+httpdns.volcengineapi.com
+httpdns.yunxindns.com
+apidns.kwd.inkuai.com
+httpdns.kwd.inkuai.com
+dns.iqiyi.com
+dns.qiyipic.iqiyi.com
+doh.iqiyi.com
+doh.ptqy.gitv.tv
+dotserver.douyucdn.cn
+hdns.ksyun.com
+httpdns.platform.dbankcloud.cn
+httpdns-browser.platform.dbankcloud.cn
+httpdns.platform.dbankcloud.com
+httpdns.bcelive.com
+httpdns.browser.miui.com
+httpdns.cctv.com
+httpdns.danuoyi.tbcache.com
+httpdns.gslb.yy.com
+httpdns.huaweicloud.com
+httpdns.kg.qq.com
+httpdns.n.shifen.com
+httpdns.ocloud.heytapmobi.com
+httpdns.push.heytapmobi.com
+httpdns.pro
+httpdns.zybang.com
